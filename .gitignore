@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+node_modules/
+*.log
+.env*
+account-router/*.d.ts
+account-router/jsconfig.json
+account-router/config.json
+config.json
+jobs/
+*.png
+*.sqlite*

@@ -1,0 +1,10 @@
+{
+  "name": "herdr-account-router",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs && python3 -B -m unittest discover -s tests"
+  }
+}

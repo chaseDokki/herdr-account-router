@@ -1,0 +1,54 @@
+{
+  "place": "none",
+  "title": "Account Router",
+  "overlay": {
+    "kind": "dialog",
+    "width": 800,
+    "height": 0.84
+  },
+  "palette": [
+    {
+      "title": "我的工作與監看 · Account Router",
+      "command": "mod.open",
+      "args": {
+        "name": "account-router"
+      },
+      "words": "dispatch accounts quota usage agents services monitor"
+    },
+    {
+      "title": "背景服務 · Account Router",
+      "command": "account-router.services",
+      "words": "services"
+    },
+    {
+      "title": "子任務 · Account Router",
+      "command": "account-router.kids",
+      "words": "kids"
+    },
+    {
+      "title": "閒置分頁 · Account Router",
+      "command": "account-router.idle",
+      "words": "idle"
+    },
+    {
+      "title": "訂閱帳戶 · Account Router",
+      "command": "account-router.accounts",
+      "words": "accounts"
+    },
+    {
+      "title": "新增帳戶 · Account Router",
+      "command": "account-router.add",
+      "words": "add"
+    },
+    {
+      "title": "新增 API 來源 · Account Router",
+      "command": "account-router.api",
+      "words": "api"
+    },
+    {
+      "title": "API 設定 · Account Router",
+      "command": "account-router.plans",
+      "words": "plans"
+    }
+  ]
+}
